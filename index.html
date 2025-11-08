@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matrix Scanner - Advanced Threat Detection System. Профессиональная программа для проверки файлов на наличие читов и вредоносного ПО.">
+    <meta name="keywords" content="anticheat, scanner, threat detection, file scanner, cheat detection">
+    <meta name="author" content="Matrix Scanner Team">
+    
+    <title>Matrix Scanner - Advanced Threat Detection System</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <i class="fas fa-shield-halved"></i>
+                    <span>MATRIX SCANNER</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#download">Download</a></li>
+                    <li><a href="#requirements">Requirements</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <button class="burger-menu" id="burger-menu" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h1 class="hero-title">MATRIX SCANNER</h1>
+                    <p class="hero-subtitle">Advanced Threat Detection System</p>
+                    <p class="hero-description">
+                        Профессиональное решение для обнаружения и анализа потенциальных угроз.
+                        Быстрое сканирование, минимум ложных срабатываний, автономная работа.
+                    </p>
+                    
+                    <!-- Download Buttons -->
+                    <div class="download-buttons" id="download">
+                        <button class="btn btn-download" data-platform="windows">
+                            <i class="fab fa-windows"></i>
+                            <div class="btn-content">
+                                <span class="btn-text">Download for Windows</span>
+                                <span class="btn-subtext">v2.4.1 • 12.1 MB</span>
+                            </div>
+                        </button>
+                        <button class="btn btn-download" data-platform="macos">
+                            <i class="fab fa-apple"></i>
+                            <div class="btn-content">
+                                <span class="btn-text">Download for macOS</span>
+                                <span class="btn-subtext">v2.4.1 • 12.1 MB</span>
+                            </div>
+                        </button>
+                        <button class="btn btn-download" data-platform="linux">
+                            <i class="fab fa-linux"></i>
+                            <div class="btn-content">
+                                <span class="btn-text">Download for Linux</span>
+                                <span class="btn-subtext">v2.4.1 • 12.1 MB</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <p class="download-note">
+                        <i class="fas fa-check-circle"></i>
+                        Бесплатно • Открытый исходный код • Кроссплатформенный
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">Ключевые возможности</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Быстрое сканирование</h3>
+                        <p>Высокопроизводительный движок анализирует тысячи файлов в секунду без потери качества обнаружения</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-crosshairs"></i>
+                        </div>
+                        <h3>Низкий уровень ложных срабатываний</h3>
+                        <p>Интеллектуальные алгоритмы машинного обучения минимизируют количество false positive</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-plug-circle-xmark"></i>
+                        </div>
+                        <h3>Автономный движок</h3>
+                        <p>Работает полностью offline без необходимости подключения к интернету или облачным сервисам</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-fingerprint"></i>
+                        </div>
+                        <h3>Цифровая подпись</h3>
+                        <p>Все релизы подписаны и верифицированы для обеспечения подлинности и безопасности</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>API для интеграции</h3>
+                        <p>Расширенный API позволяет интегрировать сканер в ваши собственные проекты и workflow</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Детальная отчётность</h3>
+                        <p>Подробные логи и отчёты о каждом обнаруженном файле с рекомендациями по действиям</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What's Included Section -->
+        <section class="included">
+            <div class="container">
+                <h2 class="section-title">Что входит в комплект</h2>
+                <div class="included-grid">
+                    <div class="included-item">
+                        <i class="fas fa-box-archive"></i>
+                        <span>Установочный пакет (MSI/DMG/DEB)</span>
+                    </div>
+                    <div class="included-item">
+                        <i class="fas fa-book"></i>
+                        <span>Полная документация</span>
+                    </div>
+                    <div class="included-item">
+                        <i class="fas fa-file-signature"></i>
+                        <span>Цифровая подпись сертификата</span>
+                    </div>
+                    <div class="included-item">
+                        <i class="fas fa-database"></i>
+                        <span>База сигнатур угроз</span>
+                    </div>
+                    <div class="included-item">
+                        <i class="fas fa-terminal"></i>
+                        <span>CLI инструмент</span>
+                    </div>
+                    <div class="included-item">
+                        <i class="fas fa-life-ring"></i>
+                        <span>Техническая поддержка</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Requirements -->
+        <section class="requirements" id="requirements">
+            <div class="container">
+                <h2 class="section-title">Системные требования</h2>
+                <div class="requirements-grid">
+                    <div class="requirement-card">
+                        <div class="requirement-header">
+                            <i class="fab fa-windows"></i>
+                            <h3>Windows</h3>
+                        </div>
+                        <ul>
+                            <li><strong>ОС:</strong> Windows 10 / 11 (64-bit)</li>
+                            <li><strong>Процессор:</strong> Intel Core i3 или AMD эквивалент</li>
+                            <li><strong>RAM:</strong> 4 GB минимум, 8 GB рекомендуется</li>
+                            <li><strong>Диск:</strong> 500 MB свободного места</li>
+                        </ul>
+                    </div>
+                    <div class="requirement-card">
+                        <div class="requirement-header">
+                            <i class="fab fa-apple"></i>
+                            <h3>macOS</h3>
+                        </div>
+                        <ul>
+                            <li><strong>ОС:</strong> macOS 11.0 Big Sur или новее</li>
+                            <li><strong>Процессор:</strong> Intel или Apple Silicon (M1/M2)</li>
+                            <li><strong>RAM:</strong> 4 GB минимум, 8 GB рекомендуется</li>
+                            <li><strong>Диск:</strong> 450 MB свободного места</li>
+                        </ul>
+                    </div>
+                    <div class="requirement-card">
+                        <div class="requirement-header">
+                            <i class="fab fa-linux"></i>
+                            <h3>Linux</h3>
+                        </div>
+                        <ul>
+                            <li><strong>Ядро:</strong> Linux Kernel 5.4 или новее</li>
+                            <li><strong>Дистрибутивы:</strong> Ubuntu 20.04+, Fedora 35+, Debian 11+</li>
+                            <li><strong>RAM:</strong> 3 GB минимум, 6 GB рекомендуется</li>
+                            <li><strong>Диск:</strong> 400 MB свободного места</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security & Verification -->
+        <section class="security">
+            <div class="container">
+                <h2 class="section-title">Безопасность и верификация</h2>
+                <div class="security-content">
+                    <div class="security-card">
+                        <div class="security-badge">
+                            <i class="fas fa-shield-check"></i>
+                            <span>VERIFIED</span>
+                        </div>
+                        <h3>Текущая версия</h3>
+                        <div class="version-info">
+                            <div class="version-item">
+                                <span class="label">Версия:</span>
+                                <span class="value" id="current-version">2.4.1</span>
+                            </div>
+                            <div class="version-item">
+                                <span class="label">Дата релиза:</span>
+                                <span class="value" id="release-date">15 января 2025</span>
+                            </div>
+                            <div class="version-item">
+                                <span class="label">Размер (Windows):</span>
+                                <span class="value" id="file-size-win">12.1 MB</span>
+                            </div>
+                            <div class="version-item">
+                                <span class="label">SHA256:</span>
+                                <span class="value hash" id="sha256-hash">
+                                    14eaa78d966d6bd075533f3befa307de6a40975edf87ce80eebff82c10d4d7c8
+                                </span>
+                            </div>
+                        </div>
+                        <button class="btn btn-secondary" id="verify-btn">
+                            <i class="fas fa-check-double"></i>
+                            Проверить подпись
+                        </button>
+                    </div>
+
+                    <div class="changelog-card">
+                        <h3><i class="fas fa-clock-rotate-left"></i> История изменений</h3>
+                        <div class="changelog">
+                            <div class="changelog-item">
+                                <div class="changelog-header">
+                                    <span class="version">v2.4.1</span>
+                                    <span class="date">15.01.2025</span>
+                                </div>
+                                <ul>
+                                    <li>Исправлена критическая уязвимость в модуле анализа</li>
+                                    <li>Улучшена производительность на 25%</li>
+                                    <li>Добавлена поддержка новых форматов файлов</li>
+                                </ul>
+                            </div>
+                            <div class="changelog-item">
+                                <div class="changelog-header">
+                                    <span class="version">v2.4.0</span>
+                                    <span class="date">28.12.2024</span>
+                                </div>
+                                <ul>
+                                    <li>Новый движок машинного обучения</li>
+                                    <li>Интеграция с системой отчётности</li>
+                                    <li>Поддержка macOS на Apple Silicon</li>
+                                </ul>
+                            </div>
+                            <div class="changelog-item">
+                                <div class="changelog-header">
+                                    <span class="version">v2.3.5</span>
+                                    <span class="date">10.12.2024</span>
+                                </div>
+                                <ul>
+                                    <li>Исправления ошибок и улучшение стабильности</li>
+                                    <li>Обновлена база сигнатур</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Является ли Matrix Scanner бесплатным?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да, Matrix Scanner полностью бесплатен как для личного, так и для коммерческого использования. Проект распространяется под лицензией MIT с открытым исходным кодом.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Как часто обновляется база сигнатур?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>База сигнатур обновляется еженедельно. Критические обновления выпускаются по мере необходимости. Программа автоматически проверяет наличие обновлений при запуске.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Требуется ли подключение к интернету?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Нет, Matrix Scanner работает полностью автономно. Интернет требуется только для загрузки обновлений базы сигнатур, но это опционально.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Какие форматы файлов поддерживаются?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Сканер поддерживает все основные исполняемые форматы: EXE, DLL, SYS (Windows), APP, DYLIB (macOS), ELF, SO (Linux), а также архивы ZIP, RAR, 7Z и документы с макросами.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Как проверить цифровую подпись загруженного файла?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Используйте команду: <code>certutil -hashfile MatrixScanner.exe SHA256</code> (Windows) или <code>shasum -a 256 MatrixScanner.dmg</code> (macOS/Linux). Сравните полученный хеш с указанным на сайте.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Доступна ли техническая поддержка?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да, вы можете задать вопросы через GitHub Issues, Discord сообщество или написать на support@matrixscanner.com. Среднее время ответа — 24 часа.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Matrix Scanner</h4>
+                    <p>Профессиональное решение для обнаружения угроз и анализа файлов.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Ссылки</h4>
+                    <ul>
+                        <li><a href="#download">Скачать</a></li>
+                        <li><a href="#features">Возможности</a></li>
+                        <li><a href="#">Документация</a></li>
+                        <li><a href="#">API Reference</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Поддержка</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">GitHub Issues</a></li>
+                        <li><a href="#">Discord Community</a></li>
+                        <li><a href="mailto:support@matrixscanner.com">Email Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Правовая информация</h4>
+                    <ul>
+                        <li><a href="#">Лицензия MIT</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Условия использования</a></li>
+                        <li><a href="#">Безопасность</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Matrix Scanner. Все права защищены. Распространяется под лицензией MIT.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Download Modal -->
+    <div class="modal" id="download-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <h3><i class="fas fa-download"></i> Выберите зеркало для загрузки</h3>
+            <p class="modal-platform"></p>
+            <div class="mirror-list">
+                <!-- ВАЖНО: Замените на реальные ссылки на ваши файлы -->
+                <a href="#" class="mirror-link" data-mirror="primary">
+                    <i class="fas fa-server"></i>
+                    <div>
+                        <strong>Основной сервер</strong>
+                        <span>Рекомендуется</span>
+                    </div>
+                </a>
+                <a href="#" class="mirror-link" data-mirror="github">
+                    <i class="fab fa-github"></i>
+                    <div>
+                        <strong>GitHub Releases</strong>
+                        <span>Официальный репозиторий</span>
+                    </div>
+                </a>
+                <a href="#" class="mirror-link" data-mirror="mirror">
+                    <i class="fas fa-cloud"></i>
+                    <div>
+                        <strong>Зеркало CDN</strong>
+                        <span>Быстрая загрузка</span>
+                    </div>
+                </a>
+            </div>
+            <p class="download-info">
+                <i class="fas fa-info-circle"></i>
+                После загрузки рекомендуется проверить SHA256 хеш файла
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
+
